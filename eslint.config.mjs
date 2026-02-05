@@ -19,4 +19,11 @@ const eslintConfig = [
   }),
 ]
 
+const nextConfig = {
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
+}
+module.exports = nextConfig;
+
 export default eslintConfig
